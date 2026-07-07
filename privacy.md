@@ -23,4 +23,4 @@ Since no data is collected, none is shared, sold, or retained.
 
 ## Contact
 
-If you have any questions about this policy: **tkgngjg@gmail.com**
+If you have any questions about this policy: **gfgkmn@gmail.com**

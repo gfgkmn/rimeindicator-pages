@@ -27,6 +27,6 @@ included in the app).
 
 ## Support
 
-Questions, bug reports, feature requests: **tkgngjg@gmail.com**
+Questions, bug reports, feature requests: **gfgkmn@gmail.com**
 
 [Privacy Policy](privacy)
